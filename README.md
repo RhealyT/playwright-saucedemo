@@ -172,16 +172,10 @@ The UI tests would then focus primarily on validating the customer journey and v
 
 Given more time, the following improvements would be implemented:
 
-- Apply the Page Object Model (POM) design pattern
-- Store test data in external JSON fixtures
-- Add environment configuration support
 - Execute tests across multiple browsers
 - Capture screenshots on failure
 - Add video recording for failed tests
-- Integrate reporting tools such as Allure
-- Configure CI/CD execution using GitHub Actions
 - Add API tests for backend validation
-- Improve reusable helper functions to reduce duplicated code
 
 ---
 
