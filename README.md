@@ -226,4 +226,3 @@ secret_sauce
 # Author
 
 Rhealyn Tugagao
-QA Automation Engineer
